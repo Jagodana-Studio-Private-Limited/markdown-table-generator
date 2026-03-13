@@ -1,14 +1,12 @@
 {
-  "name": "{{TOOL_NAME}}",
-  "short_name": "{{TOOL_SHORT_NAME}}",
-  "description": "{{TOOL_DESCRIPTION}}",
+  "name": "Markdown Table Generator",
+  "short_name": "MD Table Gen",
+  "description": "Create beautiful markdown tables visually with an interactive grid editor.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
   "icons": [
-    {
-      "src": "/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    },
     {
       "src": "/icon-192.png",
       "sizes": "192x192",
@@ -21,11 +19,5 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ],
-  "theme_color": "{{BRAND_COLOR}}",
-  "background_color": "#ffffff",
-  "display": "standalone",
-  "orientation": "portrait-primary",
-  "start_url": "/",
-  "scope": "/"
+  ]
 }
